@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-01 · 第二批
+
+[补齐 LobsterAI 十月审计版可恢复归档](research/ownership-review-2026-12-01-b.md)，新增[创建计划与宿主计划模式的双图对照](research/solutions/lobster-selected-skills-and-plan-mode.md)，更新两个冻结技能路径。
+
 ## 2026-12-01 · 宿主路由与修复授权
 
 补齐国内专项记录，订正来源地图的第三方归档边界。旧版 LobsterAI 的路由输出可为空，AWorld 自审修复请求与一次授权有独立条件。见 [本批日志](research/log/2026-12-01.md)。

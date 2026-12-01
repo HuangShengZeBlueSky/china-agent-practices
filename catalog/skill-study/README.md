@@ -6,7 +6,7 @@
 
 ## 当前状态
 
-截至2026-12-01：历史入口5组，新增入口4组，未读3,076组；已有部分依赖核查5组，完整组0，实跑0。目录文件读完不自动等于运行时传递依赖和宿主验收；既有证据与每个 occurrence 状态分别保留。
+截至2026-12-01：历史入口5组，新增入口5组，未读3,075组；已有部分依赖核查6组，完整组0，实跑0。目录文件读完不自动等于运行时传递依赖和宿主验收；既有证据与每个 occurrence 状态分别保留。
 
 ## 记录结构
 
@@ -49,3 +49,7 @@ content_id 表示入口内容组。occurrences 保留每个 source_id、仓库�
 ## 2026-11-22
 
 [MiniMax审查技能](../../research/solutions/minimax-skill-review-validator-boundaries.md)完成冻结入口、两引用和脚本阅读；目录4/4，宿主/CI仍待核。[AWorld控制器](../../research/solutions/aworld-controller-error-boundary.md)接续部分传递依赖，整组仍未验收。
+
+## 2026-12-01 第二批
+
+[创建计划与宿主计划模式](../../research/solutions/lobster-selected-skills-and-plan-mode.md)对照分片 c 的新入口与分片 6 的前端设计。两条路径均继续核对网关后的真实读取与验收。

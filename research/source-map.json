@@ -1127,6 +1127,17 @@
           ],
           "manifest": "research/evidence/2026-12-01/source-review.json",
           "execution_status": "not_run"
+        },
+        {
+          "checked_at": "2026-12-01",
+          "scope": "十月审计固定树恢复、技能路由与计划模式、即时通信职责差异",
+          "evidence": [
+            "research/ownership-review-2026-12-01-b.md",
+            "research/solutions/lobster-selected-skills-and-plan-mode.md",
+            "research/evidence/2026-12-01-b/source-review.json"
+          ],
+          "manifest": "snapshots/netease-youdao/LobsterAI/cbbe6492a02684218376102f383569affeac4b2b/manifest.json",
+          "execution_status": "not_run"
         }
       ]
     },

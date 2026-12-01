@@ -5552,13 +5552,20 @@
           "equivalence_evidence": null,
           "evidence_file": "research/evidence/2026-12-01/source-review.json",
           "open_questions": [
-            "冻结宿主 IPC 消费者到模型输入及读取工具回执、预览和验收；新 HEAD 的 DSH 接线另核。"
+            "OpenClaw 网关实际读正文、工具回填与下一模型请求；预览/用户验收及更晚版本宿主。"
           ],
           "direct_dependency_review": {
             "read": 2,
             "total": 2,
             "scope": "完整入口与同目录许可；宿主仅核路由生成和IPC返回"
-          }
+          },
+          "supplementary_reviews": [
+            {
+              "evidence": "research/evidence/2026-12-01-b/source-review.json",
+              "solution": "research/solutions/lobster-selected-skills-and-plan-mode.md",
+              "scope": "显式所选技能的首轮请求、计划模式和网关边界"
+            }
+          ]
         }
       ]
     },

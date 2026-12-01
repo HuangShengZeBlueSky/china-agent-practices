@@ -135,3 +135,7 @@ GitHub 是本轮排期、证据和研究进度的持久入口。研究看板保�
 ## 2026-12-01
 
 [两类来源](ownership-review-2026-12-01.md)完成31条专项登记；[前端技能的路由](solutions/lobster-frontend-skill-routing.md)与[AWorld修复决定](solutions/aworld-candidate-repair-feedback.md)各追一条真实宿主分支。[周末复核补记](review-2026-12-01.md) · [本批日志](log/2026-12-01.md)。
+
+## 2026-12-01 第二批
+
+[网易有道两版核查](ownership-review-2026-12-01-b.md)补齐十月审计版本的恢复证据。[创建计划与宿主计划模式](solutions/lobster-selected-skills-and-plan-mode.md)从技能选择追到网关请求和不完整计划的重试。

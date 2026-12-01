@@ -1890,6 +1890,42 @@
       "path": "src/renderer/components/cowork/skillSystemPrompt.ts",
       "bytes": 2709,
       "sha256": "9e3cfa42060d6905a4cd67d1a20c43fc0b6d8e66bf5fe63aca1d363db9f2d834"
+    },
+    {
+      "path": "src/renderer/components/cowork/selectedSkillRoutingPrompt.ts",
+      "bytes": 2110,
+      "sha256": "3b6ac359db238920011d56b2cd7ade0adfa6c1f64986535f4a085bcae32f5eed",
+      "git_blob": "11fec478837d0222135e10bbbe61aa9d0e25b608"
+    },
+    {
+      "path": "src/renderer/components/cowork/selectedSkillRoutingPrompt.test.ts",
+      "bytes": 3427,
+      "sha256": "b05b22c4e0459ec65ca3d7c41a6648ad30013b1565e57726ac64df59ce6b743f",
+      "git_blob": "5bfe46dd98df2a58f4154dcd38aa105b98c5b2f5"
+    },
+    {
+      "path": "src/renderer/components/cowork/skillSystemPrompt.test.ts",
+      "bytes": 2493,
+      "sha256": "661c37aa610b043fbf5d4df8322b83f74dee03c80c7b5d91891f1b1cc73db4b7",
+      "git_blob": "00d4b406b6a098bf218c8501505c404d48d92ca8"
+    },
+    {
+      "path": "src/renderer/components/cowork/coworkStartRequest.ts",
+      "bytes": 5141,
+      "sha256": "eb70d0dcb301e56793f95d214d5c2cc0a9d3b2bb4867bfb626feffae64039a8f",
+      "git_blob": "4f19a0d531819f46a4a51c3fccb5d71b44daa8ab"
+    },
+    {
+      "path": "src/renderer/components/cowork/coworkStartRequest.test.ts",
+      "bytes": 4425,
+      "sha256": "f6d78fd71ce8fc2e469ed06f9e5618fc6d3887d0f3bd58c4ca973206c2899807",
+      "git_blob": "0acfd7d3f4e5b2e4c75eb2a991904038c868245f"
+    },
+    {
+      "path": "src/shared/cowork/planMode.ts",
+      "bytes": 1404,
+      "sha256": "b3f08d161085fd636d7c9014baa3c16141319b8de46a1910f294ce483f2a0b90",
+      "git_blob": "ee4cf838a5ee323e7839347d0ab58714cb91488a"
     }
   ],
   "skills": [
@@ -2128,6 +2164,12 @@
         }
       ],
       "evidence": "research/evidence/2026-12-01/source-review.json"
+    },
+    {
+      "date": "2026-12-01",
+      "evidence": "research/evidence/2026-12-01-b/source-review.json",
+      "scope": "第二批：新核创建计划入口，补所选技能、计划模式与首次请求的宿主依赖",
+      "solution": "research/solutions/lobster-selected-skills-and-plan-mode.md"
     }
   ]
 }

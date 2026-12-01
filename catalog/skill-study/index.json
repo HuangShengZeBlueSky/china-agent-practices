@@ -16,9 +16,9 @@
   "content_groups": 3085,
   "occurrences": 6235,
   "entry_states": {
-    "not_read": 3076,
+    "not_read": 3075,
     "prior_entry_read_only": 5,
-    "entry_read": 4
+    "entry_read": 5
   },
   "shards": [
     {

@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-01",
+  "batch": "b",
+  "owner": "网易有道",
+  "official_product": "https://lobsterai.youdao.com/",
+  "repository": "netease-youdao/LobsterAI",
+  "scope": "P1-01 冻结版与十月审计版，以及冻结队列两条路径",
+  "source_type": "官方提交、测试源码和技能正文；静态阅读",
+  "compared": {
+    "base": "b649d5c80f25887e6d0c1ff04024150f7476da5d",
+    "target": "cbbe6492a02684218376102f383569affeac4b2b",
+    "ahead": 120,
+    "behind": 0,
+    "diff": {
+      "added": 176,
+      "deleted": 26,
+      "modified": 230,
+      "renamed": 2
+    },
+    "archive_manifest": "snapshots/netease-youdao/LobsterAI/cbbe6492a02684218376102f383569affeac4b2b/manifest.json"
+  },
+  "read_or_compared_files": {
+    "b649d5c80f25887e6d0c1ff04024150f7476da5d": [
+      {
+        "path": "LICENSE",
+        "bytes": 1071,
+        "sha256": "d78fed889d8af30fa754f0e4c91511f18013a3cec4207086696828b28ebba164",
+        "git_blob": "2094f1ea57032a74b187ef89dbd391715df37fb2",
+        "preserved_as": "files/LICENSE"
+      },
+      {
+        "path": "SKILLs/create-plan/SKILL.md",
+        "bytes": 2497,
+        "sha256": "cc56e80de14a2d61c9b85684bba533a77c7aac295bac45c35db8b3a174438b93",
+        "git_blob": "14c8ce0e21ee167c99ffd91293d8485c6d980943",
+        "preserved_as": "files/SKILLs/create-plan/SKILL.md"
+      },
+      {
+        "path": "SKILLs/create-plan/LICENSE.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "preserved_as": "files/SKILLs/create-plan/LICENSE.txt"
+      },
+      {
+        "path": "SKILLs/frontend-design/SKILL.md",
+        "bytes": 4455,
+        "sha256": "6e0837b3ee51d51fe2fbed8a00496fd1457c1157f6540fd3b56924dcb0b76fcb",
+        "git_blob": "097b58248be043454afa11e82340ec2d60c7d003",
+        "preserved_as": "files/SKILLs/frontend-design/SKILL.md"
+      },
+      {
+        "path": "SKILLs/frontend-design/LICENSE.txt",
+        "bytes": 10174,
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "git_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+        "preserved_as": "files/SKILLs/frontend-design/LICENSE.txt"
+      },
+      {
+        "path": "src/renderer/components/cowork/selectedSkillRoutingPrompt.ts",
+        "bytes": 2110,
+        "sha256": "3b6ac359db238920011d56b2cd7ade0adfa6c1f64986535f4a085bcae32f5eed",
+        "git_blob": "11fec478837d0222135e10bbbe61aa9d0e25b608",
+        "preserved_as": "files/src/renderer/components/cowork/selectedSkillRoutingPrompt.ts"
+      },
+      {
+        "path": "src/renderer/components/cowork/selectedSkillRoutingPrompt.test.ts",
+        "bytes": 3427,
+        "sha256": "b05b22c4e0459ec65ca3d7c41a6648ad30013b1565e57726ac64df59ce6b743f",
+        "git_blob": "5bfe46dd98df2a58f4154dcd38aa105b98c5b2f5",
+        "preserved_as": "files/src/renderer/components/cowork/selectedSkillRoutingPrompt.test.ts"
+      },
+      {
+        "path": "src/renderer/components/cowork/skillSystemPrompt.ts",
+        "bytes": 2709,
+        "sha256": "9e3cfa42060d6905a4cd67d1a20c43fc0b6d8e66bf5fe63aca1d363db9f2d834",
+        "git_blob": "69ad20e79949b9b901a13e605b2b32e0813a92aa",
+        "preserved_as": "files/src/renderer/components/cowork/skillSystemPrompt.ts"
+      },
+      {
+        "path": "src/renderer/components/cowork/skillSystemPrompt.test.ts",
+        "bytes": 2493,
+        "sha256": "661c37aa610b043fbf5d4df8322b83f74dee03c80c7b5d91891f1b1cc73db4b7",
+        "git_blob": "00d4b406b6a098bf218c8501505c404d48d92ca8",
+        "preserved_as": "files/src/renderer/components/cowork/skillSystemPrompt.test.ts"
+      },
+      {
+        "path": "src/renderer/components/cowork/coworkStartRequest.ts",
+        "bytes": 5141,
+        "sha256": "eb70d0dcb301e56793f95d214d5c2cc0a9d3b2bb4867bfb626feffae64039a8f",
+        "git_blob": "4f19a0d531819f46a4a51c3fccb5d71b44daa8ab",
+        "preserved_as": "files/src/renderer/components/cowork/coworkStartRequest.ts"
+      },
+      {
+        "path": "src/renderer/components/cowork/coworkStartRequest.test.ts",
+        "bytes": 4425,
+        "sha256": "f6d78fd71ce8fc2e469ed06f9e5618fc6d3887d0f3bd58c4ca973206c2899807",
+        "git_blob": "0acfd7d3f4e5b2e4c75eb2a991904038c868245f",
+        "preserved_as": "files/src/renderer/components/cowork/coworkStartRequest.test.ts"
+      },
+      {
+        "path": "src/main/im/imCoworkHandler.ts",
+        "bytes": 41886,
+        "sha256": "d617e934ce9732cdb8d69c0b124660e7d886fd60bf3da70ea0dfdb1826278ba3",
+        "git_blob": "78f191db49466bdda235e056d6d0182ad35bba86",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/im/imCoworkHandler.test.ts",
+        "bytes": 18948,
+        "sha256": "243176db7816f5d5457834e3daf3b7b63dcb3b9d28650d0365a1fa40c9a7510a",
+        "git_blob": "0e93d2182c2cf1b86c02d52257909dcdb7528c3d",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/CoworkPromptInput.tsx",
+        "bytes": 180685,
+        "sha256": "c8c7b79bdfa04858df20caed13b7477f311487ce79d89c31a0a7bbbf00d5a286",
+        "git_blob": "dfcd156612fd423c04fcd99d09d741f97da16a17",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/CoworkView.tsx",
+        "bytes": 45184,
+        "sha256": "3209cc7320e770d86edd4a91946d0a758c5a0f5525a52b05fca21577c1b27645",
+        "git_blob": "ddbf319592ec7fe29795a7cb7a33dc75914320ed",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/services/cowork.ts",
+        "bytes": 100088,
+        "sha256": "c72a33c7e6a5f3418e53bdb5e67374200c9b29457c3b7bc60500085bcef88a24",
+        "git_blob": "a671ac2530d6ff481262b999a6a78e6d36f5a27b",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/preload.ts",
+        "bytes": 83538,
+        "sha256": "8a2a3894614496ca15084451815189b830f85fcde3ca8cf800a6f7e3834d26aa",
+        "git_blob": "8843f406f2cbb3c215ad4527274809592b5054a6",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/main.ts",
+        "bytes": 631034,
+        "sha256": "17991c14871c21e51a926dcf7985a4c97b4e4c15e0886003b857253fc3c3f043",
+        "git_blob": "0f5993560d9907acd015c74fdfcc65a02bfe74d4",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/libs/agentEngine/openclawRuntimeAdapter.ts",
+        "bytes": 516507,
+        "sha256": "b16ad5cd55e9ffb732f31ccaade6fbbe064a79aa908a1a5660032f4e7cd0f853",
+        "git_blob": "d13cef8a45f3d1ae403895cf4e4d53fcd8c06897",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/libs/agentEngine/openclawRuntimeAdapter.test.ts",
+        "bytes": 423839,
+        "sha256": "fc96edf6139ede9338f425f92f4eb27cd306ef0f337b4596234ee77132e1bcc1",
+        "git_blob": "0d44d8e4072de60bfc6853de8484ef7ffe16b518",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/shared/cowork/planMode.ts",
+        "bytes": 1404,
+        "sha256": "b3f08d161085fd636d7c9014baa3c16141319b8de46a1910f294ce483f2a0b90",
+        "git_blob": "ee4cf838a5ee323e7839347d0ab58714cb91488a",
+        "preserved_as": "files/src/shared/cowork/planMode.ts"
+      },
+      {
+        "path": "src/main/skills/skillManager.ts",
+        "bytes": 124795,
+        "sha256": "adf1b0b7aaef357ea89d5614f12c3e179d260e494e11e4195c9a451a04dbe5ef",
+        "git_blob": "2c96e32b88b6a04e3a0b70a4259e468484c77504",
+        "preserved_as": "files/src/main/skills/skillManager.ts"
+      },
+      {
+        "path": "src/main/libs/openclawConfigSync.ts",
+        "bytes": 180979,
+        "sha256": "32909bd0386be3baa96ea281e412905be73161f68743e2972af2dfdf9d2fc3f2",
+        "git_blob": "da8a7bdcc90091581a7824b1990c4fc8c12052ac",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/im/imGatewayManager.ts",
+        "bytes": 113470,
+        "sha256": "546fe12a1e4e77c2393a58a0d2b196f772bff624ed5f8d50a9de8b45e33eae24",
+        "git_blob": "a75ac05940745542b484b93b252c1ea11f7bddb6",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/im/imChatHandler.ts",
+        "bytes": 8983,
+        "sha256": "46e1095d83ad9aa647ca23af4eb6582d7b4efa66f41350705b989da82708c58b",
+        "git_blob": "ff5238e1e3cbf4366925d69e10188bdf06703dcc",
+        "preserved_as": "完整版本归档中的同路径文件"
+      }
+    ],
+    "cbbe6492a02684218376102f383569affeac4b2b": [
+      {
+        "path": "LICENSE",
+        "bytes": 1071,
+        "sha256": "d78fed889d8af30fa754f0e4c91511f18013a3cec4207086696828b28ebba164",
+        "git_blob": "2094f1ea57032a74b187ef89dbd391715df37fb2",
+        "preserved_as": "files/LICENSE"
+      },
+      {
+        "path": "SKILLs/create-plan/SKILL.md",
+        "bytes": 2497,
+        "sha256": "cc56e80de14a2d61c9b85684bba533a77c7aac295bac45c35db8b3a174438b93",
+        "git_blob": "14c8ce0e21ee167c99ffd91293d8485c6d980943",
+        "preserved_as": "files/SKILLs/create-plan/SKILL.md"
+      },
+      {
+        "path": "SKILLs/create-plan/LICENSE.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "preserved_as": "files/SKILLs/create-plan/LICENSE.txt"
+      },
+      {
+        "path": "SKILLs/frontend-design/SKILL.md",
+        "bytes": 4455,
+        "sha256": "6e0837b3ee51d51fe2fbed8a00496fd1457c1157f6540fd3b56924dcb0b76fcb",
+        "git_blob": "097b58248be043454afa11e82340ec2d60c7d003",
+        "preserved_as": "files/SKILLs/frontend-design/SKILL.md"
+      },
+      {
+        "path": "SKILLs/frontend-design/LICENSE.txt",
+        "bytes": 10174,
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "git_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+        "preserved_as": "files/SKILLs/frontend-design/LICENSE.txt"
+      },
+      {
+        "path": "src/renderer/components/cowork/selectedSkillRoutingPrompt.ts",
+        "bytes": 2110,
+        "sha256": "3b6ac359db238920011d56b2cd7ade0adfa6c1f64986535f4a085bcae32f5eed",
+        "git_blob": "11fec478837d0222135e10bbbe61aa9d0e25b608",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/selectedSkillRoutingPrompt.test.ts",
+        "bytes": 3427,
+        "sha256": "b05b22c4e0459ec65ca3d7c41a6648ad30013b1565e57726ac64df59ce6b743f",
+        "git_blob": "5bfe46dd98df2a58f4154dcd38aa105b98c5b2f5",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/skillSystemPrompt.ts",
+        "bytes": 2709,
+        "sha256": "9e3cfa42060d6905a4cd67d1a20c43fc0b6d8e66bf5fe63aca1d363db9f2d834",
+        "git_blob": "69ad20e79949b9b901a13e605b2b32e0813a92aa",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/skillSystemPrompt.test.ts",
+        "bytes": 2493,
+        "sha256": "661c37aa610b043fbf5d4df8322b83f74dee03c80c7b5d91891f1b1cc73db4b7",
+        "git_blob": "00d4b406b6a098bf218c8501505c404d48d92ca8",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/coworkStartRequest.ts",
+        "bytes": 5141,
+        "sha256": "eb70d0dcb301e56793f95d214d5c2cc0a9d3b2bb4867bfb626feffae64039a8f",
+        "git_blob": "4f19a0d531819f46a4a51c3fccb5d71b44daa8ab",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/coworkStartRequest.test.ts",
+        "bytes": 4425,
+        "sha256": "f6d78fd71ce8fc2e469ed06f9e5618fc6d3887d0f3bd58c4ca973206c2899807",
+        "git_blob": "0acfd7d3f4e5b2e4c75eb2a991904038c868245f",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/im/imCoworkHandler.ts",
+        "bytes": 18486,
+        "sha256": "0e537d61608a55c5e7c84b71bdc558aa70b9ed332e039aa56b195207f10ae39e",
+        "git_blob": "289491cfd28d2023f8ff302cda5ce38c08a254b6",
+        "preserved_as": "files/src/main/im/imCoworkHandler.ts"
+      },
+      {
+        "path": "src/main/im/imCoworkHandler.test.ts",
+        "bytes": 9663,
+        "sha256": "c3f65a6b4f77d1fd3d4e2e97d69629590cec58397beba2dfae8a9f1aa3ce5754",
+        "git_blob": "a82a4ff5b4a98ec21d994160aa42c92a0e0db45a",
+        "preserved_as": "files/src/main/im/imCoworkHandler.test.ts"
+      },
+      {
+        "path": "src/renderer/components/cowork/CoworkPromptInput.tsx",
+        "bytes": 181947,
+        "sha256": "e9bc54bafddc8fb893492d17425852dee5ddce3c3013168fbb5d3751a1372f2f",
+        "git_blob": "e5a4bf79b315007819292d9ca72c3114467c6efc",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/components/cowork/CoworkView.tsx",
+        "bytes": 45184,
+        "sha256": "3209cc7320e770d86edd4a91946d0a758c5a0f5525a52b05fca21577c1b27645",
+        "git_blob": "ddbf319592ec7fe29795a7cb7a33dc75914320ed",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/renderer/services/cowork.ts",
+        "bytes": 99807,
+        "sha256": "ee9c06c753cce3f68528bc34619286d057b4b56dfaa2ff63ee0e8f329b5c9a7e",
+        "git_blob": "947f211b544fb359296a8eb2202e95f5f23cc205",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/preload.ts",
+        "bytes": 84889,
+        "sha256": "991a08102ae8319a7f05d428e9806f8bec5a11d5d010a5bf9bcfe59202e0ece0",
+        "git_blob": "7371af457faabade584f7c40a9d8ac1b837ffab6",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/main.ts",
+        "bytes": 639750,
+        "sha256": "3aabb26d8372b194d10e05866e335deaf9725eb13783fca6734dd63bc3a22b48",
+        "git_blob": "a5a8fb0871e6bd24b09af6b2e688d11d46ec7bfc",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/libs/agentEngine/openclawRuntimeAdapter.ts",
+        "bytes": 518956,
+        "sha256": "5e789214a9a1883808ff30e26a0b8e8f23ccd5bf84893b2f8a086fc64e4b3687",
+        "git_blob": "82d388d12efc0d39570d2bb6d5507f9f12a65bca",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/libs/agentEngine/openclawRuntimeAdapter.test.ts",
+        "bytes": 430051,
+        "sha256": "d8be45cc9fae7ac3af51b0b24bfc8d1681366c825e12174891c970547d1b49f0",
+        "git_blob": "c004cb728aaa75aaf9f0f99390f3548afba70c1f",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/shared/cowork/planMode.ts",
+        "bytes": 1404,
+        "sha256": "b3f08d161085fd636d7c9014baa3c16141319b8de46a1910f294ce483f2a0b90",
+        "git_blob": "ee4cf838a5ee323e7839347d0ab58714cb91488a",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/skills/skillManager.ts",
+        "bytes": 124795,
+        "sha256": "adf1b0b7aaef357ea89d5614f12c3e179d260e494e11e4195c9a451a04dbe5ef",
+        "git_blob": "2c96e32b88b6a04e3a0b70a4259e468484c77504",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/libs/openclawConfigSync.ts",
+        "bytes": 186308,
+        "sha256": "ae63705c1780317c24da2bc49d9b56ac2f2cf0b31b5eaa79239557a5b03464c0",
+        "git_blob": "0067f874ec883999fe12006aa9a50491af98bc7c",
+        "preserved_as": "完整版本归档中的同路径文件"
+      },
+      {
+        "path": "src/main/im/imGatewayManager.ts",
+        "bytes": 111365,
+        "sha256": "926a87a2702e54346de78421de5f5f5dbeb2a371586273ee3787f58b833e8da4",
+        "git_blob": "cb5392cbfd230a16d6f56430f7787344f0ef9e0b",
+        "preserved_as": "完整版本归档中的同路径文件"
+      }
+    ]
+  },
+  "anchors": [
+    {
+      "claim": "路由清单、模式分支与首次请求",
+      "commit": "b649d5c80f25887e6d0c1ff04024150f7476da5d",
+      "locations": [
+        "src/renderer/components/cowork/CoworkPromptInput.tsx:1887-1913,1978",
+        "src/renderer/components/cowork/selectedSkillRoutingPrompt.ts",
+        "src/renderer/components/cowork/selectedSkillRoutingPrompt.test.ts:34-90",
+        "src/renderer/components/cowork/skillSystemPrompt.ts",
+        "src/renderer/components/cowork/coworkStartRequest.ts:80-114"
+      ]
+    },
+    {
+      "claim": "显示、持久化、运行请求和网关边界",
+      "commit": "b649d5c80f25887e6d0c1ff04024150f7476da5d",
+      "locations": [
+        "src/renderer/components/cowork/CoworkView.tsx:404-428,506,982",
+        "src/renderer/services/cowork.ts:1083-1095",
+        "src/main/preload.ts:651",
+        "src/main/main.ts:10276-10282,10308,10448-10457",
+        "src/main/libs/agentEngine/openclawRuntimeAdapter.ts:4724,5920-5953,6016-6066,6098-6130"
+      ]
+    },
+    {
+      "claim": "计划模式约束、恢复和完成判定",
+      "commit": "b649d5c80f25887e6d0c1ff04024150f7476da5d",
+      "locations": [
+        "src/shared/cowork/planMode.ts",
+        "src/main/libs/agentEngine/openclawRuntimeAdapter.ts:1098-1118,9148-9188,9957-9975,10448-10484",
+        "src/main/libs/agentEngine/openclawRuntimeAdapter.test.ts:178-246"
+      ]
+    },
+    {
+      "claim": "即时通信入站路径与提醒、权限职责的变化",
+      "commits": [
+        "b649d5c80f25887e6d0c1ff04024150f7476da5d",
+        "cbbe6492a02684218376102f383569affeac4b2b"
+      ],
+      "locations": [
+        "旧 src/main/main.ts:4350",
+        "旧 src/main/im/imCoworkHandler.ts:160-273",
+        "新 src/main/im/imCoworkHandler.ts:105-185,231-266,280-339",
+        "新 src/main/im/imCoworkHandler.test.ts:102-132,288-311",
+        "新 src/main/libs/openclawConfigSync.ts:2676-2690,3947-4030"
+      ]
+    }
+  ],
+  "independent_fixture": {
+    "input": "同一句八次，每一行均为「- 请继续按照前面相同的笼统要求处理相关事项，等相关事项处理之后再继续处理。」",
+    "utf16_units": 311,
+    "structural_lines": 8,
+    "measurement": "仅独立计算样例长度与行数；对源码条件作静态判断",
+    "upstream_executed": false
+  },
+  "open_questions": [
+    "原生读取工具的回执与下次模型输入",
+    "新版即时通信入站路径",
+    "用户审批后的业务可执行性"
+  ],
+  "paper_review_count": 0,
+  "upstream_execution": "not_run"
+}

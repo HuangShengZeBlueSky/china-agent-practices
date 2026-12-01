@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "current_phase": "P1",
   "current_task": "P1-01",
-  "next_action": "P1-01先核LobsterAI cbbe649版本差异与归档，再逐条核其余10-26缺口；同步接续冻结前端技能的IPC消费者/模型请求、AWorld真实Context与修复授权消费。保留原有第三方来源订正、飞书SDK与VitaBench恢复待办。",
+  "next_action": "P1-01 接续 Qwen Code 十月审计版与既有节选，核变更及归档。技能线核冻结 LobsterAI 网关读文件回执到下一模型请求、AWorld 实际修复授权。保留飞书 SDK、VitaBench 与第三方订正。",
   "phase_status": {
     "P0": "done",
     "P1": "in_progress",
@@ -27,18 +27,21 @@
     "fully_researched_groups": 0,
     "executed": 0,
     "queue": "catalog/skill-study/index.json",
-    "note": "新增冻结 frontend-design 入口、目录许可及部分宿主路由。AWorld 复核/修复推进，宿主仍部分。",
-    "new_entry_reviews": 4,
-    "partial_dependency_reviews": 5
+    "note": "第二批新增冻结 create-plan 入口，补 frontend-design 显式选择到网关的链路。两组均部分核查。",
+    "new_entry_reviews": 5,
+    "partial_dependency_reviews": 6
   },
   "today_outputs": [
     "research/ownership-review-2026-12-01.md",
     "research/solutions/lobster-frontend-skill-routing.md",
     "research/solutions/aworld-candidate-repair-feedback.md",
     "research/evidence/2026-12-01/source-review.json",
-    "research/review-2026-12-01.md"
+    "research/review-2026-12-01.md",
+    "research/ownership-review-2026-12-01-b.md",
+    "research/solutions/lobster-selected-skills-and-plan-mode.md",
+    "research/evidence/2026-12-01-b/source-review.json"
   ],
-  "last_log": "research/log/2026-12-01.md",
+  "last_log": "research/log/2026-12-01-b.md",
   "estimated_full_skill_completion": null,
   "estimate_note": "专项登记31/31，缺口关闭吞吐需另计。完整技能组0，无全量完成日。",
   "blocking_issues": [],
@@ -47,7 +50,14 @@
     "current_heads_already_snapshotted": 21,
     "current_heads_not_snapshotted": 10,
     "checked_on": "2026-10-26",
-    "scope_note": "上述31/21/10继承该日固定审计，不是2026-11-07全部HEAD刷新；部分后续核查另见来源记录。"
+    "scope_note": "上述31/21/10继承该日固定审计，不是2026-11-07全部HEAD刷新；部分后续核查另见来源记录。",
+    "subsequent_archive_verification": {
+      "as_of": "2026-12-01",
+      "commit": "cbbe6492a02684218376102f383569affeac4b2b",
+      "recoverable_from_private_repository": true,
+      "evidence": "snapshots/netease-youdao/LobsterAI/cbbe6492a02684218376102f383569affeac4b2b/manifest.json",
+      "remaining_to_review_from_historical_ten": 9
+    }
   },
   "weekend_review": "research/review-2026-12-01.md"
 }
