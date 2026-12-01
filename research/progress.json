@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-01",
   "timezone": "Asia/Shanghai",
   "current_phase": "P1",
   "current_task": "P1-01",
-  "next_action": "P1-01 接续 LobsterAI 与第三方归档余2条专项，再按现有清单核版本归档/归属缺口；技能接续AWorld冻结候选/复核/修复回传与Context/CLI接线，MiniMax具体宿主仍待核；保留飞书SDK/VitaBench原文恢复。",
+  "next_action": "P1-01先核LobsterAI cbbe649版本差异与归档，再逐条核其余10-26缺口；同步接续冻结前端技能的IPC消费者/模型请求、AWorld真实Context与修复授权消费。保留原有第三方来源订正、飞书SDK与VitaBench恢复待办。",
   "phase_status": {
     "P0": "done",
     "P1": "in_progress",
@@ -27,19 +27,20 @@
     "fully_researched_groups": 0,
     "executed": 0,
     "queue": "catalog/skill-study/index.json",
-    "note": "5历史入口保留，新增入口累计3组；本批复读AWorld冻结入口/直接依赖并核策略解析-发布-读取子链，宿主与完整Runner仍部分核查。MiniMax及lark传递依赖/宿主继续待核，完整组0、实跑0。",
-    "new_entry_reviews": 3,
-    "partial_dependency_reviews": 4
+    "note": "新增冻结 frontend-design 入口、目录许可及部分宿主路由。AWorld 复核/修复推进，宿主仍部分。",
+    "new_entry_reviews": 4,
+    "partial_dependency_reviews": 5
   },
   "today_outputs": [
-    "research/ownership-review-2026-11-24.md",
-    "research/solutions/joyagent-tool-join-and-finish.md",
-    "research/solutions/aworld-policy-resolution-and-runtime.md",
-    "research/evidence/2026-11-24/source-review.json"
+    "research/ownership-review-2026-12-01.md",
+    "research/solutions/lobster-frontend-skill-routing.md",
+    "research/solutions/aworld-candidate-repair-feedback.md",
+    "research/evidence/2026-12-01/source-review.json",
+    "research/review-2026-12-01.md"
   ],
-  "last_log": "research/log/2026-11-24.md",
+  "last_log": "research/log/2026-12-01.md",
   "estimated_full_skill_completion": null,
-  "estimate_note": "专项29/31，余2条，按近期每批1—2条约1—2批专项记录；完整版本归档、归属补证与P1验收另计。完整技能组吞吐仍0，无全量完成日。",
+  "estimate_note": "专项登记31/31，缺口关闭吞吐需另计。完整技能组0，无全量完成日。",
   "blocking_issues": [],
   "repository_audit": {
     "repositories": 31,
@@ -48,5 +49,5 @@
     "checked_on": "2026-10-26",
     "scope_note": "上述31/21/10继承该日固定审计，不是2026-11-07全部HEAD刷新；部分后续核查另见来源记录。"
   },
-  "weekend_review": "research/review-2026-11-22.md"
+  "weekend_review": "research/review-2026-12-01.md"
 }

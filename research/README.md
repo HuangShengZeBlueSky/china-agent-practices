@@ -131,3 +131,7 @@ GitHub 是本轮排期、证据和研究进度的持久入口。研究看板保�
 ## 2026-11-24
 
 [JoyAgent工具汇合](solutions/joyagent-tool-join-and-finish.md)补错误文本、并发等待和退出；[AWorld实际策略](solutions/aworld-policy-resolution-and-runtime.md)核出默认success-first为OBSERVE及发布收紧。两卡各有两类图；[归属专项](ownership-review-2026-11-24.md)推进29/31，完整技能组0、实跑0。[日志](log/2026-11-24.md)。
+
+## 2026-12-01
+
+[两类来源](ownership-review-2026-12-01.md)完成31条专项登记；[前端技能的路由](solutions/lobster-frontend-skill-routing.md)与[AWorld修复决定](solutions/aworld-candidate-repair-feedback.md)各追一条真实宿主分支。[周末复核补记](review-2026-12-01.md) · [本批日志](log/2026-12-01.md)。

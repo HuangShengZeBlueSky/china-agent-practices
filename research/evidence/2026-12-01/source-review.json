@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-01",
+  "base": "d17fa5ca037366749aadc29befb47e828cfee529",
+  "searches": [
+    "有道 龙虾 LobsterAI 官网 github 网易",
+    "LobsterAI official Youdao GitHub doubao workbuddy qwenwork skills ahang archive source"
+  ],
+  "primary_pages": [
+    "https://lobsterai.youdao.com/",
+    "https://lobsterai.youdao.com/en"
+  ],
+  "source_heads": {
+    "netease-youdao/LobsterAI": "781a7aae47b4bbc8e0671a9fd85d5c13b55eddfe",
+    "ahang1598/doubao-workbuddy-qwenwork-skills": "db8b1cff885a850462c5871e067f63c8608a192d"
+  },
+  "third_party": {
+    "url": "https://github.com/ahang1598/doubao-workbuddy-qwenwork-skills/blob/db8b1cff885a850462c5871e067f63c8608a192d/README.md",
+    "git_blob": "97e0b315d097111640aa6a81d2aea13aafb3872c",
+    "archived": false,
+    "license": "root listing no license file; metadata null; not mirrored at new HEAD",
+    "historical_manifest_blob": "1f7547e2c918a8b437fe4bba2e41401208da3e89",
+    "historical_archive_sha256_as_reported": "ebbb2c4a42a5ba26996a6e22c186aab17847fcd237a2506b96d9454149d5d464",
+    "reassembled": false
+  },
+  "verified_originals": {
+    "snapshots/netease-youdao/LobsterAI/b649d5c80f25887e6d0c1ff04024150f7476da5d/files/LICENSE": {
+      "bytes": 1071,
+      "sha256": "d78fed889d8af30fa754f0e4c91511f18013a3cec4207086696828b28ebba164",
+      "git_blob": "2094f1ea57032a74b187ef89dbd391715df37fb2"
+    },
+    "snapshots/netease-youdao/LobsterAI/b649d5c80f25887e6d0c1ff04024150f7476da5d/files/SKILLs/frontend-design/SKILL.md": {
+      "bytes": 4455,
+      "sha256": "6e0837b3ee51d51fe2fbed8a00496fd1457c1157f6540fd3b56924dcb0b76fcb",
+      "git_blob": "097b58248be043454afa11e82340ec2d60c7d003"
+    },
+    "snapshots/netease-youdao/LobsterAI/b649d5c80f25887e6d0c1ff04024150f7476da5d/files/SKILLs/frontend-design/LICENSE.txt": {
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "git_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+    },
+    "snapshots/netease-youdao/LobsterAI/b649d5c80f25887e6d0c1ff04024150f7476da5d/files/src/main/skills/skillManager.ts": {
+      "bytes": 124795,
+      "sha256": "adf1b0b7aaef357ea89d5614f12c3e179d260e494e11e4195c9a451a04dbe5ef",
+      "git_blob": "2c96e32b88b6a04e3a0b70a4259e468484c77504"
+    },
+    "snapshots/netease-youdao/LobsterAI/b649d5c80f25887e6d0c1ff04024150f7476da5d/files/src/main/skills/skillFrontmatter.ts": {
+      "bytes": 1867,
+      "sha256": "0f9bf6ce3f69ca06f4e3d1e2d00f7ebe502dfae3ca804aea06fea4970e633beb",
+      "git_blob": "d36e1b0f341036a394c743a89d563e4beeebe083"
+    },
+    "snapshots/netease-youdao/LobsterAI/b649d5c80f25887e6d0c1ff04024150f7476da5d/files/src/main/ipcHandlers/skills/handlers.ts": {
+      "bytes": 8483,
+      "sha256": "27d90ea4f98679d434776a924df48b0f68452ace08fe67addbe683ef8e98d808",
+      "git_blob": "dde9ca8f9cc442529eccdd8fc5db607fd52bb7ae"
+    },
+    "snapshots/netease-youdao/LobsterAI/781a7aae47b4bbc8e0671a9fd85d5c13b55eddfe/files/README.md": {
+      "bytes": 17442,
+      "sha256": "c9019c5c46e8e10ba94ff6fa8be3c014d28ddb73bc01792e6e4dbd6d22f54d25",
+      "git_blob": "6019e2ac125df010fc76505e8d3210e97b22a77e"
+    },
+    "snapshots/netease-youdao/LobsterAI/781a7aae47b4bbc8e0671a9fd85d5c13b55eddfe/files/LICENSE": {
+      "bytes": 1071,
+      "sha256": "d78fed889d8af30fa754f0e4c91511f18013a3cec4207086696828b28ebba164",
+      "git_blob": "2094f1ea57032a74b187ef89dbd391715df37fb2"
+    },
+    "snapshots/inclusionAI/AWorld/82af4062e29e128910afa8622c866f4b99a4d23d/files/aworld/agents/llm_agent.py": {
+      "bytes": 480471,
+      "sha256": "0e8b5061623aa69e4abd8f78d9905e5458e4f022132041d99ee7c66d363fd0b6",
+      "git_blob": "500db361d3096e7c400d058c88c5b8a77249259c"
+    },
+    "snapshots/inclusionAI/AWorld/82af4062e29e128910afa8622c866f4b99a4d23d/files/aworld/runners/execution_protocol.py": {
+      "bytes": 256172,
+      "sha256": "0779f466a87318251e707ba1fb7c356a00e22f2c03a5fe456497564dd4ecfbf5",
+      "git_blob": "e31bebe156a52f1be0de2e9f84efe3eeed5810e4"
+    }
+  },
+  "reading_ranges": [
+    "research/solutions/lobster-frontend-skill-routing.md",
+    "research/solutions/aworld-candidate-repair-feedback.md"
+  ],
+  "before_audit": {
+    "groups": 3085,
+    "paths": 6235,
+    "entry": {
+      "not_read": 3077,
+      "entry_read": 3,
+      "prior_entry_read_only": 5
+    },
+    "review": {
+      "pending": 6229,
+      "in_progress": 6
+    },
+    "full": 0
+  },
+  "execution": "static source review only",
+  "new_entry_groups": 1,
+  "completed_groups": 0,
+  "main_acceptances": 0
+}

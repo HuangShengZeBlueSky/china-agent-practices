@@ -3517,7 +3517,8 @@
             "新版 reviewer value lease 与冻结版不等价，不能迁移完整结论",
             "store.py 已全文静态核对；execution_state.py 仅 state_context/checkpoint_execution_state；controller/models/runner 与真实 Context 原子接口继续待核",
             "controller仅核safe_transition及OFF/模型分类分支；models仅核枚举、Policy默认与Event/State部分定义；完整计划/复核、真实Context与Runner待核",
-            "2026-11-24已核真实策略解析/发布/读取：默认success-first OBSERVE；完整候选/复核/修复事件回传、CLI构造与Context原子/持久接口仍待核，不将active或Policy类默认当实际模式"
+            "2026-11-24已核真实策略解析/发布/读取：默认success-first OBSERVE；完整候选/复核/修复事件回传、CLI构造与Context原子/持久接口仍待核，不将active或Policy类默认当实际模式",
+            "12-01已追自审的候选、标记剥离、修复事件与授权生成；授权消费、真实Context/CLI及独立验收分支待核。"
           ],
           "direct_dependency_review": {
             "read": 3,
@@ -3527,7 +3528,8 @@
           "supplementary_evidence": [
             "research/evidence/2026-11-21/source-review.json",
             "research/evidence/2026-11-22/source-review.json",
-            "research/evidence/2026-11-24/source-review.json"
+            "research/evidence/2026-11-24/source-review.json",
+            "research/evidence/2026-12-01/source-review.json"
           ],
           "policy_configuration_review": {
             "checked_on": "2026-11-24",
@@ -3543,7 +3545,8 @@
       "supplementary_analysis": [
         "research/solutions/aworld-protocol-persistence-boundary.md",
         "research/solutions/aworld-controller-error-boundary.md",
-        "research/solutions/aworld-policy-resolution-and-runtime.md"
+        "research/solutions/aworld-policy-resolution-and-runtime.md",
+        "research/solutions/aworld-candidate-repair-feedback.md"
       ]
     },
     {
@@ -5532,9 +5535,9 @@
     },
     {
       "content_id": "6e0837b3ee51d51fe2fbed8a00496fd1457c1157f6540fd3b56924dcb0b76fcb",
-      "entry_status": "not_read",
-      "analysis_file": null,
-      "solution_file": null,
+      "entry_status": "entry_read",
+      "analysis_file": "research/solutions/lobster-frontend-skill-routing.md",
+      "solution_file": "research/solutions/lobster-frontend-skill-routing.md",
       "occurrences": [
         {
           "source_id": "df43a4abd51a6e565e0655d2",
@@ -5542,11 +5545,20 @@
           "commit": "b649d5c80f25887e6d0c1ff04024150f7476da5d",
           "path": "SKILLs/frontend-design/SKILL.md",
           "prior_reading": null,
-          "dependency_status": "not_checked",
-          "host_status": "not_checked",
-          "review_status": "pending",
+          "dependency_status": "partially_reviewed",
+          "host_status": "partially_reviewed",
+          "review_status": "in_progress",
           "execution_status": "not_run",
-          "equivalence_evidence": null
+          "equivalence_evidence": null,
+          "evidence_file": "research/evidence/2026-12-01/source-review.json",
+          "open_questions": [
+            "冻结宿主 IPC 消费者到模型输入及读取工具回执、预览和验收；新 HEAD 的 DSH 接线另核。"
+          ],
+          "direct_dependency_review": {
+            "read": 2,
+            "total": 2,
+            "scope": "完整入口与同目录许可；宿主仅核路由生成和IPC返回"
+          }
         }
       ]
     },

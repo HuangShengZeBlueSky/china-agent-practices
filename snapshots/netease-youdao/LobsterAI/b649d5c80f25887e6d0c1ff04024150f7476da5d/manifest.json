@@ -2084,5 +2084,50 @@
     }
   ],
   "git_history_included": false,
-  "submodule_lfs_note": "源码归档不包括子模块内容、Git 历史及未内嵌的 LFS 对象；符号链接保存在原归档，不作为本地可执行链接展开。"
+  "submodule_lfs_note": "源码归档不包括子模块内容、Git 历史及未内嵌的 LFS 对象；符号链接保存在原归档，不作为本地可执行链接展开。",
+  "supplementary_reviews": [
+    {
+      "checked_at": "2026-12-01",
+      "scope": "冻结前端技能目录2文件与宿主路由；整包沿用历史记录",
+      "dependencies": [
+        {
+          "path": "LICENSE",
+          "bytes": 1071,
+          "sha256": "d78fed889d8af30fa754f0e4c91511f18013a3cec4207086696828b28ebba164",
+          "git_blob": "2094f1ea57032a74b187ef89dbd391715df37fb2"
+        },
+        {
+          "path": "SKILLs/frontend-design/SKILL.md",
+          "bytes": 4455,
+          "sha256": "6e0837b3ee51d51fe2fbed8a00496fd1457c1157f6540fd3b56924dcb0b76fcb",
+          "git_blob": "097b58248be043454afa11e82340ec2d60c7d003"
+        },
+        {
+          "path": "SKILLs/frontend-design/LICENSE.txt",
+          "bytes": 10174,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+          "git_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+        },
+        {
+          "path": "src/main/skills/skillManager.ts",
+          "bytes": 124795,
+          "sha256": "adf1b0b7aaef357ea89d5614f12c3e179d260e494e11e4195c9a451a04dbe5ef",
+          "git_blob": "2c96e32b88b6a04e3a0b70a4259e468484c77504"
+        },
+        {
+          "path": "src/main/skills/skillFrontmatter.ts",
+          "bytes": 1867,
+          "sha256": "0f9bf6ce3f69ca06f4e3d1e2d00f7ebe502dfae3ca804aea06fea4970e633beb",
+          "git_blob": "d36e1b0f341036a394c743a89d563e4beeebe083"
+        },
+        {
+          "path": "src/main/ipcHandlers/skills/handlers.ts",
+          "bytes": 8483,
+          "sha256": "27d90ea4f98679d434776a924df48b0f68452ace08fe67addbe683ef8e98d808",
+          "git_blob": "dde9ca8f9cc442529eccdd8fc5db607fd52bb7ae"
+        }
+      ],
+      "evidence": "research/evidence/2026-12-01/source-review.json"
+    }
+  ]
 }

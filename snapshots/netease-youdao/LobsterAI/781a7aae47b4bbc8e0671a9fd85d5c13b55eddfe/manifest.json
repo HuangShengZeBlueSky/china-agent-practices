@@ -1,0 +1,25 @@
+{
+  "repository": "netease-youdao/LobsterAI",
+  "commit": "781a7aae47b4bbc8e0671a9fd85d5c13b55eddfe",
+  "checked_at": "2026-12-01",
+  "scope": "指定文件节选；未收整仓",
+  "license": "MIT，随附根许可",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 17442,
+      "sha256": "c9019c5c46e8e10ba94ff6fa8be3c014d28ddb73bc01792e6e4dbd6d22f54d25",
+      "git_blob": "6019e2ac125df010fc76505e8d3210e97b22a77e"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1071,
+      "sha256": "d78fed889d8af30fa754f0e4c91511f18013a3cec4207086696828b28ebba164",
+      "git_blob": "2094f1ea57032a74b187ef89dbd391715df37fb2"
+    }
+  ],
+  "dependencies": [
+    "README 指向 DSH、桌面宿主及各扩展；本版运行依赖未展开"
+  ],
+  "evidence": "research/evidence/2026-12-01/source-review.json"
+}

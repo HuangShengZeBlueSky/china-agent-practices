@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-01",
   "note": "来源登记、入口核对、摘要阅读和全文研究分别记状态；候选不是已完成覆盖。",
   "sources": [
     {
@@ -187,7 +187,7 @@
       "version": "1c9239cc90585f57d9e06d32deffc017bbff5802",
       "analysis": "cases/bytedance-lark.md",
       "question": "第三方保存的 Base 1.5.1：从业务建模、字段设计到写入和回读验收。",
-      "backup_scope": "见 catalog/snapshots.json；官方网页例外",
+      "backup_scope": "旧版1c9239c有归档登记；4e60dd8已读远端整包清单（本批未重拼）；新版db8b1cf仅登记、未新增镜像，第三方归属与许可独立核查。",
       "full_research_complete": false,
       "latest_metadata_audit": {
         "checked_on": "2026-10-26",
@@ -196,7 +196,17 @@
         "archived": false,
         "head_backed_up": true,
         "evidence": "research/repository-audit-2026-10-26.md"
-      }
+      },
+      "supplementary_reviews": [
+        {
+          "checked_at": "2026-12-01",
+          "evidence": [
+            "research/ownership-review-2026-12-01.md"
+          ],
+          "manifest": "research/evidence/2026-12-01/source-review.json",
+          "execution_status": "not_run"
+        }
+      ]
     },
     {
       "id": "prior-doubao-archive-search",
@@ -210,7 +220,7 @@
       "version": "1c9239cc90585f57d9e06d32deffc017bbff5802",
       "analysis": "cases/bytedance-lark.md",
       "question": "保留搜索的主体、时间与比较条件，并区分知识检索和已知对象操作。",
-      "backup_scope": "见 catalog/snapshots.json；官方网页例外",
+      "backup_scope": "旧版1c9239c有归档登记；4e60dd8已读远端整包清单（本批未重拼）；新版db8b1cf仅登记、未新增镜像，第三方归属与许可独立核查。",
       "full_research_complete": false,
       "latest_metadata_audit": {
         "checked_on": "2026-10-26",
@@ -219,7 +229,17 @@
         "archived": false,
         "head_backed_up": true,
         "evidence": "research/repository-audit-2026-10-26.md"
-      }
+      },
+      "supplementary_reviews": [
+        {
+          "checked_at": "2026-12-01",
+          "evidence": [
+            "research/ownership-review-2026-12-01.md"
+          ],
+          "manifest": "research/evidence/2026-12-01/source-review.json",
+          "execution_status": "not_run"
+        }
+      ]
     },
     {
       "id": "prior-alibaba-qwen-code",
@@ -764,6 +784,14 @@
           "manifest": "research/evidence/2026-11-24/source-review.json",
           "execution_status": "static_only",
           "scope": "frozen occurrence LLMAgent policy resolution, Runner configure/read, selected ranges only; not a current HEAD refresh or full skill review"
+        },
+        {
+          "checked_at": "2026-12-01",
+          "evidence": [
+            "research/solutions/aworld-candidate-repair-feedback.md"
+          ],
+          "manifest": "research/evidence/2026-12-01/source-review.json",
+          "execution_status": "not_run"
         }
       ]
     },
@@ -1089,7 +1117,18 @@
         "archived": false,
         "head_backed_up": false,
         "evidence": "research/repository-audit-2026-10-26.md"
-      }
+      },
+      "supplementary_reviews": [
+        {
+          "checked_at": "2026-12-01",
+          "evidence": [
+            "research/ownership-review-2026-12-01.md",
+            "research/solutions/lobster-frontend-skill-routing.md"
+          ],
+          "manifest": "research/evidence/2026-12-01/source-review.json",
+          "execution_status": "not_run"
+        }
+      ]
     },
     {
       "id": "prior-shanghai-ai-lagent",
@@ -1177,7 +1216,7 @@
       "version": "1c9239cc90585f57d9e06d32deffc017bbff5802",
       "analysis": "cases/archive-collection-method.md",
       "question": "拆开本地文件同步、索引生成、变更归档与模型学习总结，并比较六个技能样本。",
-      "backup_scope": "见 catalog/snapshots.json；官方网页例外",
+      "backup_scope": "旧版1c9239c有归档登记；4e60dd8已读远端整包清单（本批未重拼）；新版db8b1cf仅登记、未新增镜像，第三方归属与许可独立核查。",
       "full_research_complete": false,
       "latest_metadata_audit": {
         "checked_on": "2026-10-26",
@@ -1186,7 +1225,17 @@
         "archived": false,
         "head_backed_up": true,
         "evidence": "research/repository-audit-2026-10-26.md"
-      }
+      },
+      "supplementary_reviews": [
+        {
+          "checked_at": "2026-12-01",
+          "evidence": [
+            "research/ownership-review-2026-12-01.md"
+          ],
+          "manifest": "research/evidence/2026-12-01/source-review.json",
+          "execution_status": "not_run"
+        }
+      ]
     },
     {
       "id": "std-skills",
