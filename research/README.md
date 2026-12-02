@@ -139,3 +139,7 @@ GitHub 是本轮排期、证据和研究进度的持久入口。研究看板保�
 ## 2026-12-01 第二批
 
 [网易有道两版核查](ownership-review-2026-12-01-b.md)补齐十月审计版本的恢复证据。[创建计划与宿主计划模式](solutions/lobster-selected-skills-and-plan-mode.md)从技能选择追到网关请求和不完整计划的重试。
+
+## 2026-12-02
+
+[Qwen Code 审计版恢复](ownership-review-2026-12-02.md) · [模型怎样收到制图技能及配色警告](solutions/qwen-dataviz-tool-feedback.md)

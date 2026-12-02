@@ -4590,9 +4590,9 @@
     },
     {
       "content_id": "1c9c7f32c9c3fc60ffb513ae40b81fc948bcd2caa20ecd2a0d2c2272ebff8a4b",
-      "entry_status": "not_read",
-      "analysis_file": null,
-      "solution_file": null,
+      "entry_status": "entry_read",
+      "analysis_file": "research/solutions/qwen-dataviz-tool-feedback.md",
+      "solution_file": "research/solutions/qwen-dataviz-tool-feedback.md",
       "occurrences": [
         {
           "source_id": "615e34afc4219ac08049d655",
@@ -4600,11 +4600,20 @@
           "commit": "2050db87ef62143f3fbca3113edb59f1a0e25da3",
           "path": "packages/core/src/skills/bundled/dataviz/SKILL.md",
           "prior_reading": null,
-          "dependency_status": "not_checked",
+          "dependency_status": "partially_reviewed",
           "host_status": "not_checked",
-          "review_status": "pending",
+          "review_status": "in_progress",
           "execution_status": "not_run",
-          "equivalence_evidence": null
+          "equivalence_evidence": null,
+          "evidence_file": "research/evidence/2026-12-02/source-review.json",
+          "direct_dependency_review": {
+            "read": 6,
+            "total": 6,
+            "scope": "目录六文件逐一哈希一致；仅共享目录阅读。"
+          },
+          "open_questions": [
+            "独立核对此版本宿主、工具权限和成图验收"
+          ]
         },
         {
           "source_id": "6083f47892d5cd9ba2112fa5",
@@ -4612,11 +4621,20 @@
           "commit": "461be87304c7b3b5d64b701207c49f236515d5fd",
           "path": "packages/core/src/skills/bundled/dataviz/SKILL.md",
           "prior_reading": null,
-          "dependency_status": "not_checked",
-          "host_status": "not_checked",
-          "review_status": "pending",
+          "dependency_status": "partially_reviewed",
+          "host_status": "partially_reviewed",
+          "review_status": "in_progress",
           "execution_status": "not_run",
-          "equivalence_evidence": null
+          "equivalence_evidence": null,
+          "evidence_file": "research/evidence/2026-12-02/source-review.json",
+          "direct_dependency_review": {
+            "read": 6,
+            "total": 6,
+            "scope": "目录六文件逐一哈希一致；仅共享目录阅读。"
+          },
+          "open_questions": [
+            "工具真实授权、成图产物、业务验收"
+          ]
         }
       ]
     },

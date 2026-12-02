@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "note": "来源登记、入口核对、摘要阅读和全文研究分别记状态；候选不是已完成覆盖。",
   "sources": [
     {
@@ -276,7 +276,21 @@
         "evidence": "research/ownership-review-2026-11-08-b.md",
         "license": "Apache-2.0",
         "visible_scope": "公开 CLI 和 SDK 源码；实际宿主部署和第三方依赖许可另核"
-      }
+      },
+      "supplementary_reviews": [
+        {
+          "checked_at": "2026-12-02",
+          "commit": "338f13366c1d86e586f7e0785942740da3503887",
+          "scope": "十月固定版恢复与制图技能对照，十一月版本状态保留",
+          "evidence": [
+            "research/ownership-review-2026-12-02.md",
+            "research/solutions/qwen-dataviz-tool-feedback.md",
+            "research/evidence/2026-12-02/source-review.json"
+          ],
+          "manifest": "snapshots/QwenLM/qwen-code/338f13366c1d86e586f7e0785942740da3503887/manifest.json",
+          "execution_status": "not_run"
+        }
+      ]
     },
     {
       "id": "prior-alibaba-qwen-agent",

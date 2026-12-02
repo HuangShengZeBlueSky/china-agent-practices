@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-02 · Qwen Code
+
+[审计版完整恢复](research/ownership-review-2026-12-02.md)，补[制图技能配色告警与宿主回执](research/solutions/qwen-dataviz-tool-feedback.md)。同目录六文件的证据与两条宿主状态分别记录。
+
 ## 2026-12-01 · 第二批
 
 [补齐 LobsterAI 十月审计版可恢复归档](research/ownership-review-2026-12-01-b.md)，新增[创建计划与宿主计划模式的双图对照](research/solutions/lobster-selected-skills-and-plan-mode.md)，更新两个冻结技能路径。

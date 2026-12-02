@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "scope": "P1-01 十月核查及分片 1 制图技能",
+  "queries": [
+    "Qwen Code Agent Skills activate_skill 渐进加载 技能 官方 文档 qwenlm",
+    "Qwen Code agent skills activate_skill tool response GitHub QwenLM official"
+  ],
+  "official_docs": "https://qwenlm.github.io/qwen-code-docs/zh/users/features/skills/",
+  "sources": [
+    "https://github.com/QwenLM/qwen-code/compare/461be87304c7b3b5d64b701207c49f236515d5fd...338f13366c1d86e586f7e0785942740da3503887",
+    "snapshots/QwenLM/qwen-code/338f13366c1d86e586f7e0785942740da3503887/manifest.json"
+  ],
+  "versions": {
+    "frozen": "461be87304c7b3b5d64b701207c49f236515d5fd",
+    "audit": "338f13366c1d86e586f7e0785942740da3503887",
+    "other_occurrence": "2050db87ef62143f3fbca3113edb59f1a0e25da3"
+  },
+  "files": [
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/SKILL.md",
+      "bytes": 2055,
+      "sha256": "1c9c7f32c9c3fc60ffb513ae40b81fc948bcd2caa20ecd2a0d2c2272ebff8a4b"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/references/anti-patterns.md",
+      "bytes": 574,
+      "sha256": "7e3727e79b4898ac93701ba8d4b18d7f5dd0a7a1972781e19e90c8b1ba80568b"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/references/choosing-a-form.md",
+      "bytes": 1223,
+      "sha256": "392220df69fe7a3c2ec1ceb75b606ece3884adbd04616d9b5ac796d50d0085bf"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/references/palette.md",
+      "bytes": 1565,
+      "sha256": "4ff614bcc470db679fe9a4d097c726a1524466ba5236cbb5f8781bda5a744a3a"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.js",
+      "bytes": 8702,
+      "sha256": "b20ac29cb6529960482d4253ba60b899dfafc4b45ba24aa0a8284e9ab6b1028b"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.test.js",
+      "bytes": 5605,
+      "sha256": "0d6679257424cad5bd2f77f93984de00772fa64d871427d5799924e9d6acd22d"
+    }
+  ],
+  "archive": {
+    "base_archive_sha256": "8490e29a15d962a9182a4f48a222321fb54f18f0b12d306491121d771e1fa54b",
+    "delta_sha256": "f13e8c5a74fd58ab025299204acb3bbc5ef39e3790cf485d8fe6fbf0d33aea97",
+    "base_root_tree": "822a763442cb48edc611884556692f445be1e264",
+    "restored_root_tree": "e80e8a6d3249cef50fd08e95afe53d7e1e388733",
+    "base_files": 12464,
+    "target_files": 13127,
+    "delta_bytes": 4978949
+  },
+  "claims": [
+    [
+      "技能加载、模型侧正文、重复确认",
+      "461be87304c7b3b5d64b701207c49f236515d5fd",
+      "packages/core/src/tools/skill.ts:928-957"
+    ],
+    [
+      "追加许可与文本组织",
+      "461be87304c7b3b5d64b701207c49f236515d5fd",
+      "packages/core/src/tools/skill-utils.ts:74,342-359"
+    ],
+    [
+      "工具回执和续轮",
+      "461be87304c7b3b5d64b701207c49f236515d5fd",
+      "packages/core/src/core/coreToolScheduler.ts:1001-1041",
+      "packages/cli/src/ui/hooks/use-llm-stream.ts:5634-5682"
+    ],
+    [
+      "退出码和配色告警",
+      "461be87304c7b3b5d64b701207c49f236515d5fd",
+      "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.js",
+      "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.test.js"
+    ],
+    [
+      "持续观察的过滤与异常输出",
+      "338f13366c1d86e586f7e0785942740da3503887",
+      "scripts/verify-pr-watch-gate.mjs:49-66",
+      "scripts/tests/verify-pr-watch-gate.test.js:44-73"
+    ]
+  ],
+  "evidence_grade": {
+    "code": "静态阅读",
+    "archive": "独立恢复验证",
+    "upstream_tests": "仅阅读",
+    "model": "未调用"
+  },
+  "remaining": [
+    "制图工具实际权限与成图审阅",
+    "较早冻结宿主",
+    "十月以外新版本备份"
+  ]
+}

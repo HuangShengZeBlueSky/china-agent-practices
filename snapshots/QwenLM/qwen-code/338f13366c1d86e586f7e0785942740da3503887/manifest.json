@@ -2,10 +2,10 @@
   "repository": "QwenLM/qwen-code",
   "commit": "338f13366c1d86e586f7e0785942740da3503887",
   "captured_on": "2026-11-08",
-  "scope": "selected_files_only",
+  "scope": "complete_tracked_tree_from_base_plus_delta_and_selected_files",
   "license": "Apache-2.0",
   "license_file": "files/LICENSE",
-  "archive_status": "not_archived",
+  "archive_status": "verified_recoverable_tree",
   "archive_url": "https://codeload.github.com/QwenLM/qwen-code/tar.gz/338f13366c1d86e586f7e0785942740da3503887",
   "files": [
     {
@@ -25,10 +25,354 @@
       "bytes": 11361,
       "sha256": "55367b61ccd2a016a0159ad886bd66a3ee6cb5e873d0c75c803c897dd245b075",
       "git_blob": "2d4f1fee82272cbad5f22394dc064e621f668aac"
+    },
+    {
+      "path": "scripts/verify-pr-watch-gate.mjs",
+      "sha256": "6b5b7cb128ad318d2eb4c90f7d1a08b4426bf071b8e86df0f4c10fc2bba207fe",
+      "bytes": 9210,
+      "git_blob": "23bca9dcf8c8d08b7c8888e6f786a82ef3ade86c"
+    },
+    {
+      "path": "scripts/tests/verify-pr-watch-gate.test.js",
+      "sha256": "40fc4cda5b93c52768a3b89b826db9fbc1dd50913f9ea147a51ac00acea648b0",
+      "bytes": 7218,
+      "git_blob": "8d5611a626bdc388bfc8d61dca058934e261eaf2"
+    },
+    {
+      "path": ".qwen/skills/verify-pr/SKILL.md",
+      "sha256": "21ba26eda7fa4e2ee2064f3091d0fd57caba3a780cb2585d895b8a6b3876e2c0",
+      "bytes": 99217,
+      "git_blob": "fdddbc18fd324fc3c716f1488aa70917b2b9b480"
+    },
+    {
+      "path": "packages/core/src/tools/skill-utils.ts",
+      "sha256": "f55dfe85733075122d0c4431bf8ff8fd59c0969eda13a5f90d2a6c0c29e58992",
+      "bytes": 21098,
+      "git_blob": "3cdf03e4bc766ef317bdfc47185881d25a073afe"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/SKILL.md",
+      "bytes": 2055,
+      "sha256": "1c9c7f32c9c3fc60ffb513ae40b81fc948bcd2caa20ecd2a0d2c2272ebff8a4b"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/references/anti-patterns.md",
+      "bytes": 574,
+      "sha256": "7e3727e79b4898ac93701ba8d4b18d7f5dd0a7a1972781e19e90c8b1ba80568b"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/references/choosing-a-form.md",
+      "bytes": 1223,
+      "sha256": "392220df69fe7a3c2ec1ceb75b606ece3884adbd04616d9b5ac796d50d0085bf"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/references/palette.md",
+      "bytes": 1565,
+      "sha256": "4ff614bcc470db679fe9a4d097c726a1524466ba5236cbb5f8781bda5a744a3a"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.js",
+      "bytes": 8702,
+      "sha256": "b20ac29cb6529960482d4253ba60b899dfafc4b45ba24aa0a8284e9ab6b1028b"
+    },
+    {
+      "path": "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.test.js",
+      "bytes": 5605,
+      "sha256": "0d6679257424cad5bd2f77f93984de00772fa64d871427d5799924e9d6acd22d"
     }
   ],
   "unresolved_dependencies": [
-    "complete source tree",
-    "runtime permission manager and hook dispatch"
-  ]
+    "运行时权限管理与实际钩子分派；外部安装依赖和生产环境"
+  ],
+  "base_manifest": "../461be87304c7b3b5d64b701207c49f236515d5fd/manifest.json",
+  "delta_parts": [
+    {
+      "path": "delta/patch.gz.part000",
+      "bytes": 98304,
+      "sha256": "f5ee08d525e377db1ca86bfbe4e8195b545e0b80d075c000429abec9f6de519e"
+    },
+    {
+      "path": "delta/patch.gz.part001",
+      "bytes": 98304,
+      "sha256": "be034302da8ced482aa51b5fe4dcba55b0b635f2fbd805886de0e9bcc6e98b96"
+    },
+    {
+      "path": "delta/patch.gz.part002",
+      "bytes": 98304,
+      "sha256": "46803a145f98c0d45ffde475e33c415df123f22a305ce0afe9b35853f9d8c52e"
+    },
+    {
+      "path": "delta/patch.gz.part003",
+      "bytes": 98304,
+      "sha256": "753eafec50fe235a418710c2beb53dd35d180e61149ec13ae6cbb60b0c688287"
+    },
+    {
+      "path": "delta/patch.gz.part004",
+      "bytes": 98304,
+      "sha256": "42534c6455eb31f68268a3f15acf58640f8ff58bf8d2290718be8a8bc2540bf8"
+    },
+    {
+      "path": "delta/patch.gz.part005",
+      "bytes": 98304,
+      "sha256": "8dc8e9f35f433d2f64833cee784998261ceb43247358c85b260c3e113adfe911"
+    },
+    {
+      "path": "delta/patch.gz.part006",
+      "bytes": 98304,
+      "sha256": "424d64d78164d0015a80f8946d63b682280695cb8591b851e19ac12bd9eef7c6"
+    },
+    {
+      "path": "delta/patch.gz.part007",
+      "bytes": 98304,
+      "sha256": "5ddd3323082f2e202931c59c755c569d3ba27d326cc8fe8c45ad04852d4bb35e"
+    },
+    {
+      "path": "delta/patch.gz.part008",
+      "bytes": 98304,
+      "sha256": "33fb41db19e0b2a08bf27a946f34f4e98f55b1d27a0b9b32dd1318d8058f74a1"
+    },
+    {
+      "path": "delta/patch.gz.part009",
+      "bytes": 98304,
+      "sha256": "6dc7400d601d88a14489b5542037d1c50d6cc51a55dd63adb03dd84d762b6bb7"
+    },
+    {
+      "path": "delta/patch.gz.part010",
+      "bytes": 98304,
+      "sha256": "6af606f723ac8f5a4903327ddc0950cabdb4eb6bc14254d6b2cddbdf118c8691"
+    },
+    {
+      "path": "delta/patch.gz.part011",
+      "bytes": 98304,
+      "sha256": "40ba5df4d1e8997c6d601bac0f50161e2ffc956e9f4ec31c9be06862a32deb12"
+    },
+    {
+      "path": "delta/patch.gz.part012",
+      "bytes": 98304,
+      "sha256": "1172ac1a3539ca1bc26411f52e9eab2ace3476dc9ca321ddb513107698c7862b"
+    },
+    {
+      "path": "delta/patch.gz.part013",
+      "bytes": 98304,
+      "sha256": "accf0cd0eb35d1a29e25190537d66f6c15bb55a167289790a31ba8b016bcba67"
+    },
+    {
+      "path": "delta/patch.gz.part014",
+      "bytes": 98304,
+      "sha256": "1fecaf315331987fe5c7f59872790d508f6bf3cbfefeab5e1577d76655953c79"
+    },
+    {
+      "path": "delta/patch.gz.part015",
+      "bytes": 98304,
+      "sha256": "4173f238bac3c46ab8a09bfab407e19cdeec86ad1cf609ca32f61187bff44998"
+    },
+    {
+      "path": "delta/patch.gz.part016",
+      "bytes": 98304,
+      "sha256": "8ce0f170bf0b0f3695519e4b7e6c434a9eb37d07f52c87225521d1de1e3746f7"
+    },
+    {
+      "path": "delta/patch.gz.part017",
+      "bytes": 98304,
+      "sha256": "b4615f3f6518b1e6c104ea6c57383a21a2915a969ecef0799e3ee456b638e364"
+    },
+    {
+      "path": "delta/patch.gz.part018",
+      "bytes": 98304,
+      "sha256": "14d813c97cd57af456c7202c1bc51af5dcbe1a2b7b832c7741e253ede7c42dd6"
+    },
+    {
+      "path": "delta/patch.gz.part019",
+      "bytes": 98304,
+      "sha256": "c553ac5eee3dc696043b68010a67fa13789a07b1c06ce7645649d4568df512cf"
+    },
+    {
+      "path": "delta/patch.gz.part020",
+      "bytes": 98304,
+      "sha256": "8b9e43b3f67d66c8cca9ea3a83aedf14d11f4de8bb22562504b7a33a05d0993c"
+    },
+    {
+      "path": "delta/patch.gz.part021",
+      "bytes": 98304,
+      "sha256": "7e09293d71f883821d7717ee8859f95d8666a16c620a4ee4e1b148e537bae2cc"
+    },
+    {
+      "path": "delta/patch.gz.part022",
+      "bytes": 98304,
+      "sha256": "18752e41f45f680635589b953e97812e6d13546956ee4319b989fca7231f2b29"
+    },
+    {
+      "path": "delta/patch.gz.part023",
+      "bytes": 98304,
+      "sha256": "80a6702a2fd14ae1e0752706dfc476140815d5f4223820bc8c6fed86cc3fe38b"
+    },
+    {
+      "path": "delta/patch.gz.part024",
+      "bytes": 98304,
+      "sha256": "d47d55e1a453c5ecb0e5f28aa256a6f2a9896dd7e61eba4decf93f204db06cbb"
+    },
+    {
+      "path": "delta/patch.gz.part025",
+      "bytes": 98304,
+      "sha256": "a4e14f01e1a689258dca2c6ac92e15dda4bf04881a216b33efad228be7f750a0"
+    },
+    {
+      "path": "delta/patch.gz.part026",
+      "bytes": 98304,
+      "sha256": "c165862308a9bc62602e6b9cb794c044e39dccb611e9bff0e4678671aa9a8a66"
+    },
+    {
+      "path": "delta/patch.gz.part027",
+      "bytes": 98304,
+      "sha256": "d96b5e08f99ea6f2d70f8e265c4bdbf31083d63c2fbe9040d53788349c1cdfc2"
+    },
+    {
+      "path": "delta/patch.gz.part028",
+      "bytes": 98304,
+      "sha256": "188f7d45907fe921e072ab97959737a6dad3c08bc311edf283eb8f7a8d2cc3c0"
+    },
+    {
+      "path": "delta/patch.gz.part029",
+      "bytes": 98304,
+      "sha256": "808472cbdcd3936754be399ff1f095072131e5689db8984d5bf2eb4984686266"
+    },
+    {
+      "path": "delta/patch.gz.part030",
+      "bytes": 98304,
+      "sha256": "d0da8c36717b855f4f70f336b39662381864c0a8c4976698d46a1b98b01297c1"
+    },
+    {
+      "path": "delta/patch.gz.part031",
+      "bytes": 98304,
+      "sha256": "75dcba9bed6671c6b861afb21ec7165cf1a3aa9277c72c4f64ae0285411c82cb"
+    },
+    {
+      "path": "delta/patch.gz.part032",
+      "bytes": 98304,
+      "sha256": "73d7ae4d5fc8c662243436c9576bcf91d69210aece8477f164e6003147cab189"
+    },
+    {
+      "path": "delta/patch.gz.part033",
+      "bytes": 98304,
+      "sha256": "7bda34b85ce4c5c6b70688a36f994b7fc8f1e45f201ebfc824c9b27772864a30"
+    },
+    {
+      "path": "delta/patch.gz.part034",
+      "bytes": 98304,
+      "sha256": "a5e9070cdf39ea98bda5ce7a61af93e832b3357e78b7c6b456cb3744a8f4a23e"
+    },
+    {
+      "path": "delta/patch.gz.part035",
+      "bytes": 98304,
+      "sha256": "1a981019e028702ea708b27b32cd0aacb24ece33466b1aa516ec707987ca059c"
+    },
+    {
+      "path": "delta/patch.gz.part036",
+      "bytes": 98304,
+      "sha256": "d02e65b271c678ee01fc14d795a74a5b35abb90632414861929ce90735474ffc"
+    },
+    {
+      "path": "delta/patch.gz.part037",
+      "bytes": 98304,
+      "sha256": "9b8d84b5869b49da9e8605c8f624ca1bed6fac3abd9cf4f3c13395ccf6641640"
+    },
+    {
+      "path": "delta/patch.gz.part038",
+      "bytes": 98304,
+      "sha256": "4645a9b160e49ddf4dfb789a79f149cf65cb59acdd2b9386aa5f2c7e998068cd"
+    },
+    {
+      "path": "delta/patch.gz.part039",
+      "bytes": 98304,
+      "sha256": "f50a315292619a661340c797d1250213240cd146740500d453cb8c81efc3ee7a"
+    },
+    {
+      "path": "delta/patch.gz.part040",
+      "bytes": 98304,
+      "sha256": "9b575555c9e9310d404d8c23783a4403349a1e3bed8ef350d51de692c2f80816"
+    },
+    {
+      "path": "delta/patch.gz.part041",
+      "bytes": 98304,
+      "sha256": "dc555072c067f9eb8e122d98c83a1118a6a7fbb4c4efeccadd203c1540c2c92e"
+    },
+    {
+      "path": "delta/patch.gz.part042",
+      "bytes": 98304,
+      "sha256": "a9b0908590a79a9602a8b56226b532acf8a78065d4ff78e87670812dccfdfa7d"
+    },
+    {
+      "path": "delta/patch.gz.part043",
+      "bytes": 98304,
+      "sha256": "38f4347c15ba382495718c020611b7e1e024ea76c4e0e732382bdf7d118260b5"
+    },
+    {
+      "path": "delta/patch.gz.part044",
+      "bytes": 98304,
+      "sha256": "4797d49281ea407793e638050a2df6218866ea92f67da2620239c1fd0e756a35"
+    },
+    {
+      "path": "delta/patch.gz.part045",
+      "bytes": 98304,
+      "sha256": "dfd9bd50a336779bf3a88bfb13c3ab3fe4020ffc3342dd97326f8a4e5eb8a66e"
+    },
+    {
+      "path": "delta/patch.gz.part046",
+      "bytes": 98304,
+      "sha256": "bb11b0de4e89eaa508567f22200397a455994ac2e6f6ff9347b567c0133a2f12"
+    },
+    {
+      "path": "delta/patch.gz.part047",
+      "bytes": 98304,
+      "sha256": "a964fe7b39ebd9ebebdcdb8fd25cd58648af8e730da74b0efc1236c7ec9bc88a"
+    },
+    {
+      "path": "delta/patch.gz.part048",
+      "bytes": 98304,
+      "sha256": "2044fe18ddf7ccd05d863afaaffff095a2ac19d1186e2810a69ee2662ded4680"
+    },
+    {
+      "path": "delta/patch.gz.part049",
+      "bytes": 98304,
+      "sha256": "411b24bd9f69439b14ad12e0d10b1b1c4c661ca875c8b29bb2a1f201ea5c9e54"
+    },
+    {
+      "path": "delta/patch.gz.part050",
+      "bytes": 63749,
+      "sha256": "4b99222b9b68bd59ab25d34a2c6b980cd70e656c0c8f938db697fa9cb90558d3"
+    }
+  ],
+  "archive_verification": {
+    "base_archive_sha256": "8490e29a15d962a9182a4f48a222321fb54f18f0b12d306491121d771e1fa54b",
+    "delta_sha256": "f13e8c5a74fd58ab025299204acb3bbc5ef39e3790cf485d8fe6fbf0d33aea97",
+    "base_root_tree": "822a763442cb48edc611884556692f445be1e264",
+    "restored_root_tree": "e80e8a6d3249cef50fd08e95afe53d7e1e388733",
+    "base_files": 12464,
+    "target_files": 13127,
+    "delta_bytes": 4978949
+  },
+  "verified_on": "2026-12-02",
+  "restore_instructions": "RESTORE.md",
+  "archive_note": "基底重取自上游，逐卷匹配私库基底清单 SHA-256 及九个 Git blob 标识。按 RESTORE.md 在新对象库中独立恢复两棵树。差异仅保存源树变化。",
+  "dependencies": {
+    "skill": "packages/core/src/skills/bundled/dataviz/SKILL.md",
+    "direct": [
+      "packages/core/src/skills/bundled/dataviz/SKILL.md",
+      "packages/core/src/skills/bundled/dataviz/references/anti-patterns.md",
+      "packages/core/src/skills/bundled/dataviz/references/choosing-a-form.md",
+      "packages/core/src/skills/bundled/dataviz/references/palette.md",
+      "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.js",
+      "packages/core/src/skills/bundled/dataviz/scripts/validate_palette.test.js"
+    ],
+    "host": [
+      "packages/core/src/tools/skill.ts",
+      "packages/core/src/tools/skill-utils.ts",
+      "packages/core/src/core/coreToolScheduler.ts",
+      "packages/cli/src/ui/hooks/use-llm-stream.ts"
+    ],
+    "watch": [
+      "scripts/verify-pr-watch-gate.mjs",
+      "scripts/tests/verify-pr-watch-gate.test.js"
+    ]
+  }
 }

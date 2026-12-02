@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "timezone": "Asia/Shanghai",
   "current_phase": "P1",
   "current_task": "P1-01",
-  "next_action": "P1-01 接续 Qwen Code 十月审计版与既有节选，核变更及归档。技能线核冻结 LobsterAI 网关读文件回执到下一模型请求、AWorld 实际修复授权。保留飞书 SDK、VitaBench 与第三方订正。",
+  "next_action": "P1-01 接续 CloudBase 十月审计版，先核对固定点、归档和恢复条件。技能接续 LobsterAI 网关回执、AWorld 修复授权及制图宿主。",
   "phase_status": {
     "P0": "done",
     "P1": "in_progress",
@@ -27,21 +27,17 @@
     "fully_researched_groups": 0,
     "executed": 0,
     "queue": "catalog/skill-study/index.json",
-    "note": "第二批新增冻结 create-plan 入口，补 frontend-design 显式选择到网关的链路。两组均部分核查。",
-    "new_entry_reviews": 5,
-    "partial_dependency_reviews": 6
+    "note": "制图技能两路径共用入口及六份目录文件的阅读，宿主分别记账。",
+    "new_entry_reviews": 6,
+    "partial_dependency_reviews": 7
   },
   "today_outputs": [
-    "research/ownership-review-2026-12-01.md",
-    "research/solutions/lobster-frontend-skill-routing.md",
-    "research/solutions/aworld-candidate-repair-feedback.md",
-    "research/evidence/2026-12-01/source-review.json",
-    "research/review-2026-12-01.md",
-    "research/ownership-review-2026-12-01-b.md",
-    "research/solutions/lobster-selected-skills-and-plan-mode.md",
-    "research/evidence/2026-12-01-b/source-review.json"
+    "research/ownership-review-2026-12-02.md",
+    "research/solutions/qwen-dataviz-tool-feedback.md",
+    "research/evidence/2026-12-02/source-review.json",
+    "snapshots/QwenLM/qwen-code/338f13366c1d86e586f7e0785942740da3503887/manifest.json"
   ],
-  "last_log": "research/log/2026-12-01-b.md",
+  "last_log": "research/log/2026-12-02.md",
   "estimated_full_skill_completion": null,
   "estimate_note": "专项登记31/31，缺口关闭吞吐需另计。完整技能组0，无全量完成日。",
   "blocking_issues": [],
@@ -52,12 +48,28 @@
     "checked_on": "2026-10-26",
     "scope_note": "上述31/21/10继承该日固定审计，不是2026-11-07全部HEAD刷新；部分后续核查另见来源记录。",
     "subsequent_archive_verification": {
-      "as_of": "2026-12-01",
-      "commit": "cbbe6492a02684218376102f383569affeac4b2b",
+      "as_of": "2026-12-02",
+      "commit": "338f13366c1d86e586f7e0785942740da3503887",
       "recoverable_from_private_repository": true,
-      "evidence": "snapshots/netease-youdao/LobsterAI/cbbe6492a02684218376102f383569affeac4b2b/manifest.json",
-      "remaining_to_review_from_historical_ten": 9
-    }
+      "evidence": "snapshots/QwenLM/qwen-code/338f13366c1d86e586f7e0785942740da3503887/manifest.json",
+      "remaining_to_review_from_historical_ten": 8
+    },
+    "subsequent_archive_verifications": [
+      {
+        "as_of": "2026-12-01",
+        "commit": "cbbe6492a02684218376102f383569affeac4b2b",
+        "recoverable_from_private_repository": true,
+        "evidence": "snapshots/netease-youdao/LobsterAI/cbbe6492a02684218376102f383569affeac4b2b/manifest.json",
+        "remaining_to_review_from_historical_ten": 9
+      },
+      {
+        "as_of": "2026-12-02",
+        "commit": "338f13366c1d86e586f7e0785942740da3503887",
+        "recoverable_from_private_repository": true,
+        "evidence": "snapshots/QwenLM/qwen-code/338f13366c1d86e586f7e0785942740da3503887/manifest.json",
+        "remaining_to_review_from_historical_ten": 8
+      }
+    ]
   },
   "weekend_review": "research/review-2026-12-01.md"
 }
